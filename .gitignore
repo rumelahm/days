@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+config.json
+claude_usage.json
+workspace/
+*.onnx
+*.bin
+*.wav
+.env*
+.DS_Store
